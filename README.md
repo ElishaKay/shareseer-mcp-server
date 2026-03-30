@@ -121,3 +121,8 @@ Love the ShareSeer MCP server? Here's how you can help:
 
 [Website](https://shareseer.com) • [X](https://x.com/shareseer) • [Email](mailto:contact@shareseer.com)
 
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/shareseer-shareseer-mcp-server).
+
